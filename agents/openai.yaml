@@ -1,0 +1,6 @@
+interface:
+  display_name: 图片转嘉立创EDA艺术PCB
+  short_description: 从图片或SVG制作艺术PCB，保留图案细节并核验嘉立创EDA工程与Gerber
+  default_prompt: 使用 $lceda-image-pcb 将提供的图片或SVG制作成嘉立创EDA艺术PCB工程，保留细节并导出经过核验的生产文件。
+policy:
+  allow_implicit_invocation: true
